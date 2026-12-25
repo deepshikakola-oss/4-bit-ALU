@@ -43,6 +43,14 @@ A testbench is used to verify the ALU functionality.
 
 The testbench applies input combinations for each supported operation and observes the output.
 
+## Simulation Results
+
+The ALU was simulated using Icarus Verilog.
+
+All six supported operations produced the expected outputs.
+
+![Simulation Output](simulation_output.png)
+
 ## ▶️ How to Run
 
 1. Open EDA Playground.
