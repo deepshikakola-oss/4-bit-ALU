@@ -33,7 +33,7 @@ The ALU takes two 4-bit inputs (A and B), a 3-bit selection signal, and produces
 
 ## 🛠️ Tools Used
 
-- Verilog / SystemVerilog
+- Verilog 
 - EDA Playground
 - Icarus Verilog
 
